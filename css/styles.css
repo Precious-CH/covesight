@@ -1077,6 +1077,42 @@ body{
 @media(max-width:600px){
   .footer-grid{grid-template-columns:1fr;gap:2rem}
 }
+/* ---------- footer social icons ---------- */
+.footer-social{margin-top:1.6rem}
+.footer-social h4{
+  margin:0 0 .9rem;
+  padding: 10px;
+}
+.footer-social ul{
+  list-style:none;
+  margin:0;
+  padding:10px;
+  display:flex;
+  gap:.8rem;
+}
+.footer-social li{margin:0}
+.footer .footer-social a{
+  width:44px;
+  height:44px;
+  display:grid;
+  place-items:center;
+  color:#D6B76A;
+  background:rgba(214,183,106,.08);
+  border:1px solid rgba(214,183,106,.5);
+  border-radius:50%;
+  transition:background .3s, color .3s, border-color .3s, transform .3s;
+}
+.footer .footer-social a:hover{
+  background:#D6B76A;
+  border-color:#D6B76A;
+  color:#0B2A57;
+  transform:translateY(-3px);
+}
+.footer-social svg{
+  width:20px;
+  height:20px;
+  fill:currentColor;
+}
 
 /* =====================================================
    GLOBAL RESPONSIVE RULES
