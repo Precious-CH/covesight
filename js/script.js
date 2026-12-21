@@ -44,3 +44,17 @@ procTabs.forEach((tab) => {
     });
   });
 });
+
+// Course search: show or hide the embedded search (it loads only when clicked)
+const csOpen = document.getElementById('csOpen');
+if (csOpen) {
+  csOpen.addEventListener('click', () => {
+    const wrap = document.getElementById('csFrame');
+    const frame = document.getElementById('csIframe');
+    const show = wrap.hidden;
+    if (show && !frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src);
+    wrap.hidden = !show;
+    csOpen.textContent = show ? 'Hide the search' : 'Search courses here';
+    csOpen.setAttribute('aria-expanded', show);
+  });
+}
